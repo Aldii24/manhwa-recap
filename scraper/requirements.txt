@@ -1,0 +1,5 @@
+# Best-effort fetch helper. Claude's own web tools are the primary discovery path;
+# this is the manual fallback the user can run when a page needs fetching locally.
+cloudscraper>=1.2.71
+beautifulsoup4>=4.12.0
+requests>=2.31.0

@@ -1,0 +1,30 @@
+{
+  "part": 1,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": null,
+  "scenes": [
+    {
+      "id": 1,
+      "image": "images/scene_0001.svg",
+      "startFrame": 0,
+      "durationFrames": 150,
+      "animation": "panRight"
+    },
+    {
+      "id": 2,
+      "image": "images/scene_0002.svg",
+      "startFrame": 150,
+      "durationFrames": 150,
+      "animation": "panLeft"
+    },
+    {
+      "id": 3,
+      "image": "images/scene_0003.svg",
+      "startFrame": 300,
+      "durationFrames": 300,
+      "animation": "panRight"
+    }
+  ]
+}

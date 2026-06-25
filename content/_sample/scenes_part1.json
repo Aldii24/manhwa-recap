@@ -1,0 +1,30 @@
+{
+  "part": 1,
+  "title": "_sample",
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "A lone swordsman walks into the ruined village beneath a blood red sky.",
+      "target_seconds": 5,
+      "characters": ["Kang Tae"],
+      "image_prompt": "Korean manhwa digital painting, lone swordsman in worn black hoodie walking into a ruined village, blood red sky, cinematic wide shot, 16:9",
+      "animation": "auto"
+    },
+    {
+      "id": 2,
+      "narration": "He grips his cracked blade and remembers the day everything was taken away.",
+      "target_seconds": 5,
+      "characters": ["Kang Tae"],
+      "image_prompt": "Korean manhwa digital painting, close shot of a young man gripping a cracked sword, sorrowful expression, embers in the air, 16:9",
+      "animation": "auto"
+    },
+    {
+      "id": 3,
+      "narration": "Far above the clouds a council of immortals watches in silence as the boy they once exiled returns to challenge the heavens and reclaim the name his family lost.",
+      "target_seconds": 10,
+      "characters": ["Kang Tae"],
+      "image_prompt": "Korean manhwa digital painting, grand council of immortals seated above the clouds looking down, vast celestial palace, dramatic god rays, 16:9",
+      "animation": "auto"
+    }
+  ]
+}

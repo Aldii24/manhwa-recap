@@ -1,0 +1,10 @@
+{
+  "style": "Korean manhwa digital painting, cinematic lighting, high detail, muted palette, 16:9",
+  "characters": {
+    "PROTAGONIST_NAME": {
+      "appearance": "age + build + face + hair color/style + eye color",
+      "outfit": "signature clothing that stays constant across scenes",
+      "marks": "scars / accessories / anything distinctive for consistency"
+    }
+  }
+}

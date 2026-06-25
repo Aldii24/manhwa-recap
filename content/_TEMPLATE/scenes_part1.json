@@ -1,0 +1,14 @@
+{
+  "part": 1,
+  "title": "TITLE_SLUG",
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "First spoken line of the recap. ~12-14 words for a 5s scene.",
+      "target_seconds": 5,
+      "characters": ["PROTAGONIST_NAME"],
+      "image_prompt": "[style] + [character block] + [scene action] + 16:9 cinematic wide shot",
+      "animation": "auto"
+    }
+  ]
+}
